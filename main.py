@@ -21,6 +21,7 @@ app = FastAPI(title="Physical AI RAG API", lifespan=lifespan)
 origins = [
     "http://localhost:3000",
     "http://127.0.0.1:3000",
+    "https://physical-ai-textbook-frontend001-he.vercel.app",
 ]
 
 app.add_middleware(
